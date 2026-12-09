@@ -1,7 +1,11 @@
 {
-    "gold": 71,
+    "gold": 373,
     "bag": [
-        "Potion"
+        "Potion",
+        "Potion",
+        "Sword",
+        "Shield",
+        "Sword"
     ],
-    "last_opened": "2026-12-09 13:42"
+    "last_opened": "2026-12-09 15:23"
 }

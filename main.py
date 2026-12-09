@@ -2,7 +2,7 @@ import json
 from datetime import datetime
 import loot_box
 try:
-    with open("save_json", "r") as f:
+    with open("save.json", "r") as f:
         hero =json.load(f)
 except FileNotFoundError:
     hero = {"gold": 0, "bag": [], "last_opened": ""}
